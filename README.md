@@ -1,3 +1,13 @@
+# pstack-codex
+
+Phase 1 adapts [Lauren Tan’s pstack](pstack/) for Codex. Start with `$poteto-mode`.
+See the [installation, review and update guide](codex/README.md) and [Codex bindings](codex/CODEX.md).
+The adapter and pstack use the [MIT license](pstack/LICENSE). This branch is under review.
+
+The original Cursor marketplace follows. Only pstack is installed by the Codex adapter.
+
+---
+
 # Cursor plugins
 
 Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.
